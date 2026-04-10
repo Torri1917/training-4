@@ -1,0 +1,33 @@
+.blk1 {
+    width: 100%;
+    height: 92vh;
+    display: flex;
+    flex-direction: column;
+    /* gap: 1vh; */
+}
+
+.blk1>div {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* gap: 0.5vw; */
+    height: 100%;
+
+}
+
+.blk1>div>div {
+    flex: 1;
+    background-color: aliceblue;
+    width: 100%;
+    height: 100%;
+    font-size: 2vw;
+}
+
+.blk1>div>div>div:nth-child(1) {
+    font-size: 1em;
+}
+
+.blk1>div>div>div:nth-child(2) {
+    font-size: 0.45em;
+}
